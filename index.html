@@ -3,9 +3,9 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta name="theme-color" content="#071215">
+<meta name="theme-color" content="#101116">
 <meta name="apple-mobile-web-app-capable" content="yes">
-<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
 <title>Rami Gym + Mobility Tracker</title>
 <style>
 :root{--bg:#071215;--surface:#0d1c20;--surface2:#12262b;--line:#214047;--text:#f3f8f8;--muted:#91a6aa;--accent:#5bd7c8;--accentDark:#072421;--danger:#ff8f8f;--safeBottom:env(safe-area-inset-bottom,0px);--safeTop:env(safe-area-inset-top,0px)}
@@ -36,7 +36,11 @@ main.js-routed .page-screen.active{display:block!important}
 .session-actions .reset-gym-checks{width:auto;min-height:38px;padding:7px 12px;color:#ffb3b3;border-color:rgba(255,143,143,.34);background:rgba(255,143,143,.06)}
 @media(max-width:420px){.session-actions .reset-gym-checks{width:100%;min-height:42px}}
 </style>
-<link rel="stylesheet" href="./training-theme.css?v=3"><script src="./training-theme.js?v=3"></script></head>
+<link rel="stylesheet" href="./training-theme.css?v=3"><script src="./training-theme.js?v=3"></script><link rel="manifest" href="./manifest.webmanifest?v=1">
+<link rel="apple-touch-icon" sizes="180x180" href="./icons/training-180.png">
+<link rel="icon" type="image/svg+xml" href="./icons/training.svg">
+<meta name="apple-mobile-web-app-title" content="Training">
+</head>
 <body>
 <div class="app-shell">
 <header class="app-top"><div class="training-toolbar"><div class="training-switch" aria-label="Training area"><a href="#gymA" aria-current="page"><span data-ui-icon="gym"></span>Gym</a><a href="./practices.html#today" ><span data-ui-icon="practices"></span>Practices</a></div><button class="theme-toggle" type="button" aria-label="Change color theme"></button></div><div class="top-row"><a class="home-link" href="#gymA" aria-label="Gym A">A</a><div class="top-title"><div class="brand">Rami Training</div><strong>Gym + Mobility Tracker</strong><div class="today" id="todayLabel"></div></div><a class="top-next" href="#stretch" aria-label="Stretching">○</a></div></header>
